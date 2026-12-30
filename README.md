@@ -1,5 +1,5 @@
 # Kiran Mehra | Software Engineer
-### C# · .NET · ASP.NET Core · Blazor · SQL Server
+### C# · ASP.NET Core · Blazor · SQL Server
 
 📍 Bhopal, India
 
